@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Harry Potter Tickets Website">
+    <meta name="author" content="Rana Mohamed">
+    <meta name="robots" content="index=follow">
+    <meta property="og:title" content="Tickets Event">
+    <meta property="og:url" content="https://about_harry_potter.com">
+    <meta property="og:type" content="website">
+    <title>Harry Potter</title>
+
+    <style>
+        body {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            background-color: #f9f7db;
+            color: #2b1d0e;
+            font-size: 20px;
+            line-height: 1.6;
+            margin: 5px;
+            padding: 40px;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+            font-variant: small-caps;
+            letter-spacing: 2px;
+            color: #740001;
+            font-weight: bold;
+            text-align: left;
+        }
+
+        input, button, textarea, select {
+            font-family: inherit;
+            font-size: inherit;
+            color: #f4dca0d2;
+            background-color: #2b1d0e;
+            border: 1px solid #e4b53ea7;
+        }
+
+        .image {
+            float: right;
+            margin: 5px 0 15px 25px;
+            shape-outside: circle();
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px double #fff9a9;
+            outline: 1px solid #5c4018;
+            filter: sepia(30%) contrast(108%) brightness(95%);
+            box-shadow: 0 6px 16px rgba(43, 29, 14, 0.45);
+            transition: transform 0.5s ease, filter 0.5s ease, box-shadow 0.5s ease;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .image:hover {
+            transform: scale(1.05);
+            filter: sepia(0%) contrast(80%) brightness(103%);
+            box-shadow: 0 8px 20px rgba(223, 193, 58, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+    <h1 align="left">Harry Potter</h1>
+    <hr width="300" size="1" color="gray" align="left">
+    <p align="left" style="font-size: 20px;">Harry Potter is a gorgeous movie. It has influenced me for a long time. It also affected many people through its emotional story. Let's dive through the details.</p>
+    <h2>An Overview</h2>
+    <image src="C:\Users\w.i\OneDrive\Desktop\HackClub\Harry Potter Tickets\harry potter images.jpg" alt="Harry and His Friends in a Whimisecal Scene." class="image"></image>
+    <p>Harry Potter is a seven-book fantasy series by J.K. Rowling, following orphaned wizard Harry Potter as he attends Hogwarts School of Witchcraft and Wizardy and fights the dark wizard Lord Voldemort. Raised by his unkind non-magical relatives (The Dursleys), Harry learns on his eleventh birthday that he is famous in the wizarding world for surviving Voldemort's attack as a baby, an attack that killed his parents and left a lightning-bolt scar on his his forehead.</p>
+    <p>At Hogwarts, Harry teams up with his best friends Ron Weasley and Hermione Granger across seven school years:</p>
+    <ul>
+        <li>Philosopher's / Sorcerer's Stone (Book 1): Harry enters Hogwarts, learns magic and Quidditch, and stops a weakened Voldemort (working through Professor Quirrell) from stealing a stone that grants immortality.</li>
+        <li>Chamber of Secrets (Book 2): Harry a monster attacks students at Hogwarts students at Hogwarts; Harry destroys Tom Riddle's diary and rescues Ron's sister, Ginny, from the Chamber's basilisk.</li>
+        <li>Prisoner of Azkaban (Book 3): Harry learns escaped convict Sirius Black is actually his innocent godfather, while the true traitor, Peter Pettigrew, gets away.</li>
+        <li>Goblet of Fire (Book 4): Drawn into the dangerous Triwizard Tournament, Harry witnesses Cedric Digory's murder and Voldemort's return to a full body.</li>
+        <li>Order of the Phoenix (Book 5): Amid Ministry denial and opposition, Harry helps lead Dumbledore's Army. learns about a prophecy tied to him and Voldemort, and loses Sirius in battle.</li>
+        <li>Half-Blood Prince (Book 6): Harry learns about Horcruxes, objects holding pieces of Voldemort's soul that keep him alive, while Severus Snape kills headmaster Albus Dumbledore.</li>
+        <li>Deathly Hallows (Book 7): Leaving Hogwarts to hunt down Horcruxes, Harry discovers he is accidentally one himself, survives Voldemort's curse, helps defeat Voldemort in the Battle of Hogwarts, and is shown thriving 19 years later.</li>
+    </ul>
+
+    <div class = "input">
+        <button type="button" onclick="showFavoriteSeason()" class="button">So, what's your favorite season of the series?</button>
+        <input type="text" id="seasonInput" class="input" placeholder="Submit.">
+    </div>
+
+</body>
+</html>
